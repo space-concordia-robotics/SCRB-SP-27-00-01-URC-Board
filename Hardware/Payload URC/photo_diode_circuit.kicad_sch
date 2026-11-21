@@ -593,6 +593,349 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:PESD3V3U1UL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PESD3V3U1UL"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-882"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD3V3U1UL.pdf"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ultra low capacitance unidirectional ESD protection diode, 3.3V, SOD-882"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SOD?882"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PESD3V3U1UL_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PESD3V3U1UL_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SCRB_STD_Passives:C0805"
 			(pin_numbers
 				(hide yes)
@@ -904,6 +1247,26 @@
 		)
 		(uuid "68396681-8258-46d8-b4fc-f22df525ef2b")
 	)
+	(text "C\n"
+		(exclude_from_sim no)
+		(at 175.514 112.776 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6f668727-6701-4331-9412-9b7ee2f07920")
+	)
+	(text "ESD PROTECTION"
+		(exclude_from_sim no)
+		(at 162.814 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "75a7472d-1716-41f3-bd39-1a89d13cb714")
+	)
 	(text "Photodiode circuit"
 		(exclude_from_sim no)
 		(at 191.77 21.59 0)
@@ -915,11 +1278,71 @@
 		)
 		(uuid "c210a6e6-5295-477f-8b8e-c63b2ea400a1")
 	)
+	(text "A"
+		(exclude_from_sim no)
+		(at 156.464 107.442 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c2c41354-ab31-4714-a7b5-2064d9eb8196")
+	)
+	(text "A"
+		(exclude_from_sim no)
+		(at 171.958 112.776 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ec056ce8-60d4-484e-b904-79794ce0b03e")
+	)
+	(text "C\n"
+		(exclude_from_sim no)
+		(at 162.56 107.188 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fc233f10-f7e0-49f8-8e19-85bb8b772956")
+	)
 	(junction
 		(at 173.99 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0acdbd6a-07bd-4d8f-8e79-447ba85d3a40")
+	)
+	(junction
+		(at 148.59 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84ba513b-6045-4667-913e-85b973927a5b")
+	)
+	(junction
+		(at 148.59 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "956d75dd-e547-4acc-bcdb-37ff1f7e5150")
+	)
+	(junction
+		(at 196.85 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0284305-ec72-45d3-b153-08e93c33bdb1")
+	)
+	(junction
+		(at 177.8 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac305041-41bd-4baa-867c-0d1dd57419cf")
+	)
+	(junction
+		(at 163.83 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db5161cf-8ce0-44ef-970e-a95bbaea6b7b")
 	)
 	(no_connect
 		(at 186.69 104.14)
@@ -971,23 +1394,23 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 101.6) (xy 186.69 101.6)
+			(xy 147.32 101.6) (xy 177.8 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "54dcc923-38d4-4296-94c6-05a7f7cfe57e")
+		(uuid "4502d16c-1a15-465f-8446-4c0fb59b45b4")
 	)
 	(wire
 		(pts
-			(xy 165.1 99.06) (xy 173.99 99.06)
+			(xy 163.83 99.06) (xy 173.99 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "55eadbe2-803a-44d3-975b-fff1a47f5603")
+		(uuid "54d847bb-154d-45c5-9d3c-546acca0846d")
 	)
 	(wire
 		(pts
@@ -1011,6 +1434,26 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 101.6) (xy 177.8 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d5f9f1-8fde-435c-b85a-63f06f8de0cf")
+	)
+	(wire
+		(pts
+			(xy 163.83 99.06) (xy 163.83 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67f471dd-bb24-492b-86ac-4910b7ab0e63")
+	)
+	(wire
+		(pts
 			(xy 210.82 111.76) (xy 210.82 104.14)
 		)
 		(stroke
@@ -1018,6 +1461,26 @@
 			(type default)
 		)
 		(uuid "6f6c14e7-6e4c-4aad-945b-382faf91da7d")
+	)
+	(wire
+		(pts
+			(xy 196.85 55.88) (xy 196.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "737334ff-a6ce-47e4-9c30-38d5cefdd04f")
+	)
+	(wire
+		(pts
+			(xy 181.61 73.66) (xy 196.85 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e70be84-1710-45c8-859e-02584b07026b")
 	)
 	(wire
 		(pts
@@ -1031,13 +1494,33 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 64.77) (xy 196.85 88.9)
+			(xy 147.32 99.06) (xy 163.83 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d7d5df-868d-41b0-bfd8-a2dc46a6a379")
+	)
+	(wire
+		(pts
+			(xy 196.85 73.66) (xy 196.85 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8ce410f2-be72-4191-8e2f-f7657bf79083")
+	)
+	(wire
+		(pts
+			(xy 148.59 105.41) (xy 156.21 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d060463-66b9-43d8-99a9-5add442e6232")
 	)
 	(wire
 		(pts
@@ -1051,7 +1534,17 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 104.14) (xy 165.1 104.14)
+			(xy 196.85 68.58) (xy 196.85 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf39d67-5210-40a2-bc05-82d36c72e691")
+	)
+	(wire
+		(pts
+			(xy 148.59 104.14) (xy 147.32 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1061,7 +1554,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 104.14) (xy 166.37 109.22)
+			(xy 148.59 104.14) (xy 148.59 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1071,13 +1564,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 64.77) (xy 196.85 64.77)
+			(xy 148.59 109.22) (xy 170.18 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c68e4ca4-960c-43b3-a678-98699955408d")
+		(uuid "c11556e4-1744-4d68-9b34-16c9a12d00c0")
 	)
 	(wire
 		(pts
@@ -1089,9 +1582,19 @@
 		)
 		(uuid "e3512ec5-7139-4f5d-a835-ef1393bd29ba")
 	)
+	(wire
+		(pts
+			(xy 177.8 101.6) (xy 186.69 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0eb640f-48f7-4d6b-ab00-4702bc5a1882")
+	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 196.85 64.77 0)
+		(at 196.85 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1232,6 +1735,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 196.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "7dacacd5-6cd2-4479-9105-492a1aac1fcf")
 		)
@@ -1360,6 +1874,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 173.99 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "050d016b-165d-4a64-938f-4d1a48bb79ef")
 		)
@@ -1452,7 +1977,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 166.37 109.22 0)
+		(at 148.59 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1463,7 +1988,7 @@
 		(fields_autoplaced yes)
 		(uuid "7213747c-057e-4608-a0f8-4de13a2947d5")
 		(property "Reference" "#PWR043"
-			(at 166.37 115.57 0)
+			(at 148.59 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1474,7 +1999,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.37 114.3 0)
+			(at 148.59 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1484,7 +2009,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 109.22 0)
+			(at 148.59 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1495,7 +2020,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 109.22 0)
+			(at 148.59 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1506,7 +2031,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.37 109.22 0)
+			(at 148.59 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1523,6 +2048,192 @@
 			(project "PAYLOAD-URC"
 				(path "/536101af-7462-4550-960d-41c0e5530942/9a6c10bf-5646-4c92-a04d-732f7f68979e/71b36fc0-90d9-468a-a488-960b6476cc05"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 196.85 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8aa5fe69-4dea-45a9-9521-31022024bf0d")
+		(property "Reference" "JP5"
+			(at 199.39 62.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 199.39 64.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 196.85 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 201.93 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 196.85 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a46891d2-7dd1-4098-9263-b306e3621ec0")
+		)
+		(pin "2"
+			(uuid "2bea0586-6dca-4c66-9304-4fd5bb4534f7")
+		)
+		(instances
+			(project "PAYLOAD-URC"
+				(path "/536101af-7462-4550-960d-41c0e5530942/9a6c10bf-5646-4c92-a04d-732f7f68979e/71b36fc0-90d9-468a-a488-960b6476cc05"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PESD3V3U1UL")
+		(at 173.99 109.22 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f415f26-6605-4e4a-92dc-b5b370d067a0")
+		(property "Reference" "D5"
+			(at 178.562 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PESD3V3U1UL"
+			(at 178.562 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 173.99 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD3V3U1UL.pdf"
+			(at 173.99 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ultra low capacitance unidirectional ESD protection diode, 3.3V, SOD-882"
+			(at 173.99 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 173.99 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0a699c35-cfd7-4349-ad3f-5cafc9470f69")
+		)
+		(pin "1"
+			(uuid "80c14ece-7a85-4e56-b3dc-8c78a78b6897")
+		)
+		(instances
+			(project "PAYLOAD-URC"
+				(path "/536101af-7462-4550-960d-41c0e5530942/9a6c10bf-5646-4c92-a04d-732f7f68979e/71b36fc0-90d9-468a-a488-960b6476cc05"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -1608,7 +2319,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 180.34 72.39 0)
+		(at 181.61 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1619,7 +2330,7 @@
 		(fields_autoplaced yes)
 		(uuid "ac792867-9536-4c52-a86c-12b0f36e3df1")
 		(property "Reference" "#PWR030"
-			(at 180.34 78.74 0)
+			(at 181.61 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1630,7 +2341,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 180.34 77.47 0)
+			(at 181.61 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1640,7 +2351,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 72.39 0)
+			(at 181.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1651,7 +2362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 72.39 0)
+			(at 181.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1662,7 +2373,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 72.39 0)
+			(at 181.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1685,8 +2396,101 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PESD3V3U1UL")
+		(at 160.02 105.41 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c31b1c98-ba9e-4fe8-ab5f-57021dabb282")
+		(property "Reference" "D2"
+			(at 161.036 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PESD3V3U1UL"
+			(at 161.036 119.634 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 160.02 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD3V3U1UL.pdf"
+			(at 160.02 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ultra low capacitance unidirectional ESD protection diode, 3.3V, SOD-882"
+			(at 160.02 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 160.02 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7eed8d66-c7a4-457c-bc33-044cf7c412a0")
+		)
+		(pin "1"
+			(uuid "5fdf1280-7114-4e05-bab4-ff8c606c01ba")
+		)
+		(instances
+			(project "PAYLOAD-URC"
+				(path "/536101af-7462-4550-960d-41c0e5530942/9a6c10bf-5646-4c92-a04d-732f7f68979e/71b36fc0-90d9-468a-a488-960b6476cc05"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SCRB_STD_Passives:C0805")
-		(at 180.34 68.58 0)
+		(at 181.61 77.47 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1697,7 +2501,7 @@
 		(dnp no)
 		(uuid "d3e69fb5-9804-4c3b-8a51-0219a3e156eb")
 		(property "Reference" "C18"
-			(at 176.53 65.5815 0)
+			(at 177.8 74.4715 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1708,7 +2512,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 176.53 68.1215 0)
+			(at 177.8 77.0115 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1719,7 +2523,7 @@
 			)
 		)
 		(property "Footprint" "SCRB_STD_Passives:C0805"
-			(at 180.34 82.296 0)
+			(at 181.61 91.186 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1730,7 +2534,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 68.58 0)
+			(at 181.61 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1741,7 +2545,7 @@
 			)
 		)
 		(property "Description" "SMD capacitor"
-			(at 179.832 80.01 0)
+			(at 181.102 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1752,7 +2556,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 176.53 70.6615 0)
+			(at 177.8 79.5515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1763,7 +2567,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 180.34 68.58 0)
+			(at 181.61 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1774,7 +2578,18 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 180.34 68.58 0)
+			(at 181.61 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 181.61 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1801,7 +2616,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 160.02 101.6 0)
+		(at 142.24 101.6 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1812,7 +2627,7 @@
 		(dnp no)
 		(uuid "ebfe7c29-1bd0-4f36-aab8-589f2b5b4f5b")
 		(property "Reference" "J9"
-			(at 157.48 100.3299 0)
+			(at 139.7 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1823,7 +2638,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 157.48 102.8699 0)
+			(at 139.7 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1834,7 +2649,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Hirose:Hirose_DF57H-3P-1.2V_1x03_P1.2mm_Socket"
-			(at 160.02 101.6 0)
+			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1845,7 +2660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 101.6 0)
+			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1856,7 +2671,18 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 160.02 101.6 0)
+			(at 142.24 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 142.24 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

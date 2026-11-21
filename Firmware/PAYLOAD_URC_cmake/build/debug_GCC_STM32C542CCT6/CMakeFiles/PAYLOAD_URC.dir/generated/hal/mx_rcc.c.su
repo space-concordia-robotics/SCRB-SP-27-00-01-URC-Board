@@ -1,0 +1,3 @@
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/generated/hal/mx_rcc.c:44:17:mx_rcc_init	24	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/generated/hal/mx_rcc.c:96:6:mx_rcc_deinit	8	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/generated/hal/mx_rcc.c:104:17:mx_rcc_peripherals_clock_config	4	static

@@ -1,0 +1,10 @@
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:2330:22:LL_APB2_GRP1_EnableClock	48	static,ignoring_inline_asm
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:2416:22:LL_APB2_GRP1_DisableClock	40	static,ignoring_inline_asm
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:2451:22:LL_APB2_GRP1_ForceReset	16	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:2486:22:LL_APB2_GRP1_ReleaseReset	16	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:2146:22:HAL_RCC_TIM15_EnableClock	8	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:2216:22:HAL_RCC_TIM15_DisableClock	8	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:3626:22:HAL_RCC_TIM15_Reset	8	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/generated/hal/mx_tim15.c:33:19:mx_tim15_init	40	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/generated/hal/mx_tim15.c:89:6:mx_tim15_deinit	8	static
+/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/generated/hal/mx_tim15.c:100:19:mx_tim15_gethandle	4	static

@@ -1371,6 +1371,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 170.18 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d2d294fe-b6db-4884-b8fb-539f02573ebf")
 		)
@@ -1482,6 +1493,17 @@
 			)
 		)
 		(property "KiLib_Generator" "package/gullwing"
+			(at 83.82 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 83.82 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1607,6 +1629,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 71.12 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "39b95bc3-2289-4ff2-b04c-d29a58a34581")
 		)
@@ -1709,6 +1742,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 153.67 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 153.67 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -1822,6 +1866,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 62.23 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "35c8816a-9727-44d8-9f66-868295234252")
 		)
@@ -1891,6 +1946,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 158.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 158.75 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2006,6 +2072,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 76.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 76.2 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2199,6 +2276,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 161.29 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 161.29 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2447,6 +2535,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 81.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cc137fcf-e5af-4d8b-b54e-61581c7fbc57")
 		)
@@ -2540,6 +2639,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 147.32 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 147.32 77.47 0)
 			(hide yes)
 			(show_name no)

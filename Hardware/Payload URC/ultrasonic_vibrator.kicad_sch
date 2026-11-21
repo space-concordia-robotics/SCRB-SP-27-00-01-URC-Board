@@ -567,6 +567,184 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SCRB_STD_Passives:C0805"
 			(pin_numbers
 				(hide yes)
@@ -835,7 +1013,7 @@
 		)
 	)
 	(rectangle
-		(start 113.03 24.13)
+		(start 113.03 19.05)
 		(end 187.96 78.74)
 		(stroke
 			(width 0)
@@ -847,7 +1025,7 @@
 		(uuid "1fcaf5b1-3c26-4078-a587-f5f16f8e347d")
 	)
 	(rectangle
-		(start 13.97 24.13)
+		(start 13.97 19.05)
 		(end 107.95 78.74)
 		(stroke
 			(width 0)
@@ -890,7 +1068,7 @@
 		)
 		(uuid "5a0ccecd-f484-46cd-94ba-bbcd4338a48e")
 	)
-	(text "Ultrasonic vibrator circuit\n"
+	(text "Vibrator circuit\n"
 		(exclude_from_sim no)
 		(at 90.678 16.764 0)
 		(effects
@@ -901,9 +1079,9 @@
 		)
 		(uuid "6890a365-306e-4a54-9ecf-f06c685fadbc")
 	)
-	(text "Ultrasonic vibrator"
+	(text "Vibrator"
 		(exclude_from_sim no)
-		(at 144.018 27.178 0)
+		(at 144.272 21.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -913,7 +1091,7 @@
 	)
 	(text "Driver"
 		(exclude_from_sim no)
-		(at 64.516 26.67 0)
+		(at 63.5 21.336 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1005,6 +1183,16 @@
 			(type default)
 		)
 		(uuid "3e614585-c7d1-444c-981c-74c3458bd5dd")
+	)
+	(wire
+		(pts
+			(xy 73.66 34.29) (xy 73.66 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eccbc7c-5629-46ed-b9a5-ef88da4a035d")
 	)
 	(wire
 		(pts
@@ -1118,7 +1306,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 34.29) (xy 73.66 38.1)
+			(xy 73.66 21.59) (xy 73.66 24.13)
 		)
 		(stroke
 			(width 0)
@@ -1168,7 +1356,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 73.66 34.29 0)
+		(at 73.66 21.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1268,6 +1456,17 @@
 			)
 		)
 		(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
+			(at 73.66 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 73.66 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1495,6 +1694,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 93.98 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "862e02b0-51f5-46f1-821a-6495bfcc4899")
 		)
@@ -1677,6 +1887,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 33.02 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f67bad74-3f14-4da9-b89a-aefd2d92ae43")
 		)
@@ -1846,6 +2067,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 73.66 29.21 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbf0cddc-8787-464a-8897-23cc8e86434f")
+		(property "Reference" "JP6"
+			(at 71.12 27.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 71.12 30.4799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 73.66 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 68.58 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 73.66 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7f4ead9-5ab6-44a0-af5d-1648c7bd292f")
+		)
+		(pin "2"
+			(uuid "4d69132d-40f4-4326-bcc8-6d06652daa31")
+		)
+		(instances
+			(project "PAYLOAD-URC"
+				(path "/536101af-7462-4550-960d-41c0e5530942/d53a3fe0-cf14-46e5-83f4-5974ff42168d/64a16d29-9a09-4ff1-9e24-46115c76655c"
+					(reference "JP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SCRB_STD_Passives:C0805")
 		(at 95.25 38.1 270)
 		(mirror x)
@@ -1935,6 +2249,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 95.25 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 95.25 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -2039,6 +2364,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 168.91 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 168.91 49.53 0)
 			(hide yes)
 			(show_name no)

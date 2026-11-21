@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/cmake_install.cmake",
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/arch/cmsis/cmake_install.cmake",
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/stm32c5xx_dfp/cmake_install.cmake",
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/stm32c5xx_drivers/cmake_install.cmake",
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/utilities/syscalls/cmake_install.cmake",
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/generated/hal/cmake_install.cmake",
+		"/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Projects/SCRB-SP-27-00-01-URC-Board/Firmware/PAYLOAD_URC_cmake/build/debug_GCC_STM32C542CCT6/generated/utilities/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

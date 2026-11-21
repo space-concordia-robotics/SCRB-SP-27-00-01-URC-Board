@@ -1,0 +1,5 @@
+"Reference","Qty","Value","Footprint","Datasheet","Description"
+"D1","1","DS178_LUXEON_UV_U_Line_405nm","LED_SMD:LED_Cree-XP","","Light emitting diode"
+"D2","1","SST-08-UV-A130H-G405-00","LED_SMD:LED_Cree-XP","","Light emitting diode"
+"J1,J2","2","Conn_01x02","SCRB_STD_Passives:R0805","","Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+"R28,R29","2","10","SCRB_STD_Passives:R0805","","SMD resistor"

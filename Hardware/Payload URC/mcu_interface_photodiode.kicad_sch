@@ -773,6 +773,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f346d15a-efee-4a11-a885-3b0844168a65")
 		)
@@ -867,6 +878,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 179.07 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 179.07 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -989,6 +1011,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 154.94 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "288fb370-608a-4b53-a1c2-3102fd03b91c")
 		)
@@ -1094,6 +1127,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 167.64 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 167.64 111.76 0)
 			(hide yes)
 			(show_name no)

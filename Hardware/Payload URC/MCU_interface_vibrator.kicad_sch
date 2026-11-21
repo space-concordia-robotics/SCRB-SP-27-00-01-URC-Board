@@ -525,6 +525,17 @@
 				)
 			)
 		)
+		(property "Sim.Pins" ""
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e126a79-aac8-45cc-a1c0-9437f3437d90")
 		)
@@ -630,6 +641,17 @@
 			)
 		)
 		(property "KLC_S4.1" ""
+			(at 113.03 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
 			(at 113.03 81.28 0)
 			(hide yes)
 			(show_name no)

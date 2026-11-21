@@ -750,6 +750,18 @@
           "label": "Load capacitance",
           "name": "Load capacitance",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KiLib_Generator",
+          "name": "KiLib_Generator",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -808,7 +820,7 @@
         "uuid": "536101af-7462-4550-960d-41c0e5530942"
       }
     ],
-    "used_designators": "H1-4,SW2,D3-4,C1-26,#PWR4-6,#PWR19-22,#PWR25,#PWR28,#PWR33-45,#PWR48-51,#FLG2-3,#FLG8-9,U1-2,U4,U6,U9-12,Y1,J1,J4,J6-21,LD1-4,R1-14,R17,R20-22,R24,R28-47",
+    "used_designators": "SB1-2,H1-4,R1-14,R17,R20-22,R24,R28-47,LD1-4,JP1-8,J1,J4-21,C1-26,SW2,U1-2,U4,U6,U9-12,Y1,#PWR4-6,#PWR19-23,#PWR25,#PWR28,#PWR33-45,#PWR48-51,D1-5,#FLG2-3,#FLG8-9",
     "variants": []
   },
   "sheets": [
