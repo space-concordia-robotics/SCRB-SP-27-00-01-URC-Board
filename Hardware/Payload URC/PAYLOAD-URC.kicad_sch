@@ -6997,7 +6997,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TVS_SOD523"
+		(property "Value" "SMBJ6.0CA"
 			(at 172.72 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7008,7 +7008,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SCRB_STD_Actives:SOD-523"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 176.784 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7630,7 +7630,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TVS_SOD523"
+		(property "Value" "SMBJ6.0CA"
 			(at 172.72 151.1299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7641,7 +7641,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SCRB_STD_Actives:SOD-523"
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 176.784 149.86 0)
 			(hide yes)
 			(show_name no)

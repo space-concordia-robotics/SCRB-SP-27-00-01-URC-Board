@@ -1817,6 +1817,18 @@
 		(uuid "f7287cf1-0b0d-49c5-9eba-eecd551fdc55")
 	)
 	(junction
+		(at 96.52 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14984a43-171a-4c22-9487-598c3260c0c2")
+	)
+	(junction
+		(at 96.52 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24483cc4-db6b-40c8-9955-342ee135aaad")
+	)
+	(junction
 		(at 167.64 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1827,12 +1839,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "559e3daf-f1eb-42ee-ba41-f53900e1b510")
-	)
-	(junction
-		(at 96.52 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7217548f-c595-4d94-b278-8cc67adc878e")
 	)
 	(junction
 		(at 167.64 142.24)
@@ -1946,13 +1952,23 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 147.32) (xy 86.36 148.59)
+			(xy 67.31 132.08) (xy 67.31 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5049027c-42ae-4530-b57f-1aaed1fcb1fc")
+	)
+	(wire
+		(pts
+			(xy 92.71 129.54) (xy 96.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "544e10ed-0850-4b26-99fa-d95682a28141")
 	)
 	(wire
 		(pts
@@ -2033,16 +2049,6 @@
 			(type default)
 		)
 		(uuid "9113316e-8431-41ab-b2f6-01055aaa8023")
-	)
-	(wire
-		(pts
-			(xy 96.52 129.54) (xy 86.36 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99ad44e9-aab6-44bd-aeff-6f75a8a08091")
 	)
 	(wire
 		(pts
@@ -2136,16 +2142,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 129.54) (xy 86.36 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de746467-98c3-4a53-bba9-a73e395a7f9e")
-	)
-	(wire
-		(pts
 			(xy 295.91 140.97) (xy 309.88 140.97)
 		)
 		(stroke
@@ -2163,6 +2159,16 @@
 			(type default)
 		)
 		(uuid "e95fec19-2aa4-4fdb-bfe2-5bbff8210b7f")
+	)
+	(wire
+		(pts
+			(xy 67.31 124.46) (xy 96.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebcdba4c-0c89-4434-a7ce-3bdff5d940be")
 	)
 	(wire
 		(pts
@@ -2329,6 +2335,17 @@
 			(justify right)
 		)
 		(uuid "ad3a6bd8-366f-42ba-a75c-2eeb335cf237")
+	)
+	(hierarchical_label "UART4_RTS_DE"
+		(shape input)
+		(at 92.71 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d2df050a-116f-46be-b0df-c8fdf0b4b490")
 	)
 	(hierarchical_label "JTCK-SWCLK"
 		(shape input)
@@ -2989,7 +3006,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 148.59 0)
+		(at 67.31 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3000,7 +3017,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e1a3ee7-8385-4d7a-bba0-eab7786fa1b1")
 		(property "Reference" "#PWR035"
-			(at 86.36 154.94 0)
+			(at 67.31 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3011,7 +3028,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 153.67 0)
+			(at 67.31 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3021,7 +3038,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 148.59 0)
+			(at 67.31 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3032,7 +3049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 148.59 0)
+			(at 67.31 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3043,7 +3060,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 148.59 0)
+			(at 67.31 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +3979,7 @@
 	)
 	(symbol
 		(lib_id "SCRB_STD_Passives:R0805")
-		(at 86.36 143.51 180)
+		(at 67.31 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3973,7 +3990,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd8c4220-d994-42bc-b7ef-c2b89f115bbb")
 		(property "Reference" "R44"
-			(at 88.9 140.9699 0)
+			(at 69.85 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3984,7 +4001,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 88.9 143.5099 0)
+			(at 69.85 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3995,7 +4012,7 @@
 			)
 		)
 		(property "Footprint" "SCRB_STD_Passives:R0805"
-			(at 86.36 129.794 0)
+			(at 67.31 114.554 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4006,7 +4023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 143.51 0)
+			(at 67.31 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4017,7 +4034,7 @@
 			)
 		)
 		(property "Description" "SMD resistor"
-			(at 86.106 131.826 0)
+			(at 67.056 116.586 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4028,7 +4045,7 @@
 			)
 		)
 		(property "Precision" "1%"
-			(at 88.9 146.0499 0)
+			(at 69.85 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4039,7 +4056,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 86.36 143.51 0)
+			(at 67.31 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +4067,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 86.36 143.51 0)
+			(at 67.31 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +4078,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 86.36 143.51 0)
+			(at 67.31 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

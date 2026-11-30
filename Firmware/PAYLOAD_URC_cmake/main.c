@@ -331,6 +331,17 @@ int main(void)
 
 	   /*TEST COMMUNICATION TO MAIN BOARD*/
 
+  Chlorophyle 670 740 nm expected
+  PNM 520nm to 600nm expected
+  3rd mystery test HPTS 510nm
+
+  1st test. take led and shine it and see how much led light leaks through past cut out lens.
+  in reality, we expect 10x finer in brightness change.  USE LENS
+
+  Brightness tests max and min light
+
+
+
 
 
 	           }

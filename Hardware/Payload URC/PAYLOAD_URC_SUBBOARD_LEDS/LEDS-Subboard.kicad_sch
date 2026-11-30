@@ -163,13 +163,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "LED_Custom:GD_CSSRM3.14-AJAM-24-1-700-R33_445nm"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -177,7 +173,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -186,8 +182,348 @@
 					)
 				)
 			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
+			(property "Value" "GD CSSRM3.14-AJAM-24-1-700-R33"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_Custom:LED_OSRAM_OSLON-Square_3.0x3.0mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://look.ams-osram.com/asset/7e467f26-d173-4bdd-b755-870701928b9d/GD-CSSRM3-14.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "445nm deep blue LED, 700mA, Vf 2.92V typ, ams-OSRAM OSLON Square. Pin 3 = thermal pad"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GD_CSSRM3.14-AJAM-24-1-700-R33_445nm_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy 1.27 0) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.5) (xy 1.5 3)
+					)
+					(stroke
+						(width 0.15)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1 1.5) (xy 2.5 3)
+					)
+					(stroke
+						(width 0.15)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GD_CSSRM3.14-AJAM-24-1-700-R33_445nm_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "TH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED_Custom:SST-08-UV-A130H-G405-00"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SST-08-UV-A130H-G405-00"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_Custom:LED_Luminus_SST-08-UV_3.45x3.45mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/874/1/Luminus_SST-08H-UV_Datasheet.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "405nm UV LED, Luminus SST-08-UV-H, 130deg. Pin 3 = thermal pad"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SST-08-UV-A130H-G405-00_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy 1.27 0) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.5) (xy 1.5 3)
+					)
+					(stroke
+						(width 0.15)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1 1.5) (xy 2.5 3)
+					)
+					(stroke
+						(width 0.15)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SST-08-UV-A130H-G405-00_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "TH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -218,7 +554,7 @@
 					)
 				)
 			)
-			(property "Description" "Light emitting diode"
+			(property "Description" "Mounting Hole without connection"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -229,7 +565,7 @@
 					)
 				)
 			)
-			(property "Sim.Pins" "1=K 2=A"
+			(property "ki_keywords" "mounting hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -240,7 +576,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LED diode"
+			(property "ki_fp_filters" "MountingHole*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -251,114 +587,16 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
 					(stroke
-						(width 0)
+						(width 1.27)
 						(type default)
 					)
 					(fill
 						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -538,16 +776,6 @@
 		)
 		(uuid "de1d8cdc-47df-4608-b9bd-bfa76c92c7cc")
 	)
-	(text "LUXEON TX (L1T2) Package: 3.70 mm x 3.70 mm \n0.50 mm width x 3.30 mm height Anode / Cathode Pads\n1.30 mm width x 3.30 mm height Center Thermal Pad \n2.80 mm spacing Pad 1 to Pad 2 Center Pitch"
-		(exclude_from_sim no)
-		(at 42.672 99.314 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "428622be-b66b-465d-89c0-7fa8f36b7663")
-	)
 	(text "R3/R6 calculations"
 		(exclude_from_sim no)
 		(at 155.194 16.256 0)
@@ -567,16 +795,6 @@
 			)
 		)
 		(uuid "a53ba3c2-5461-4eaf-9761-f1330f7dcdad")
-	)
-	(text "LED_SMD:LED_Cree-XP Footprint\n3.45 mm x 3.45 mm (Outer boundary)\n0.50 mm width x 3.30 mm height Anode / Cathode Pads \n1.30 mm width x 3.30 mm height Center Thermal Pad\n2.80 mm spacing (Centered at ±1.40 mm) Pad 1 to Pad 2 Center Pitch"
-		(exclude_from_sim no)
-		(at 44.958 116.078 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b90b2865-c25a-49ad-b793-9d9fefafe1aa")
 	)
 	(text "Forward current datasheet: max 1000mA, \nmeaning max brightness \noccurs when forward current = 1000mA\nForward current chosen for safety/thermal \nconsiderations (LEDs get hot) = 500mA\nForward voltage datasheet: 2.7V-3.6V\n\nFormula 1)\nSupply voltage >= LED forward voltage + \nvoltage needed by current-limiting resistor\nSo we set supply voltage at 4V, not 3V3, \nbecause max forward voltage is 3.6V. \nThat leaves 0.4V for resistor. \n\nFormula 2)\nR=(V supply - V forward)/I forward\n\nTwo cases for R:\n1. Rmin = (4V-3.6V)/500mA\nRmin= 0.8 ohms\n\n2. Rmax=(4V-2.7V)/500mA\nRmax= 2.6 ohms\n\nIf we want max current to be 500mA, we need \nto be <=500mA. Current is max \nwhen Vf= 2.7V. So we choose R=2.6 ohms "
 		(exclude_from_sim no)
@@ -622,13 +840,23 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 53.34) (xy 33.02 63.5)
+			(xy 33.02 39.37) (xy 33.02 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3e5a0b27-49be-4486-8210-2e8682c24031")
+		(uuid "05baa09d-b234-427f-8f6f-e95f61d9cfde")
+	)
+	(wire
+		(pts
+			(xy 33.02 52.07) (xy 33.02 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c753e7c-13d3-4d30-ab2b-2c8f72d1aa51")
 	)
 	(wire
 		(pts
@@ -639,16 +867,6 @@
 			(type default)
 		)
 		(uuid "42450d0a-74b9-4d14-b783-a936e81293ef")
-	)
-	(wire
-		(pts
-			(xy 33.02 39.37) (xy 33.02 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50655471-aecd-4519-8984-3512ebcee8e0")
 	)
 	(wire
 		(pts
@@ -761,6 +979,82 @@
 		(uuid "fd0ec484-d9ca-4787-a9f5-6ac58017d50c")
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 16.51 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c1676e3-e58f-4b82-a7b5-f43527580596")
+		(property "Reference" "H6"
+			(at 19.05 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 19.05 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 16.51 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 16.51 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LEDS-Subboard"
+				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 128.27 44.45 0)
 		(unit 1)
@@ -794,7 +1088,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SCRB_STD_Passives:R0805"
+		(property "Footprint" "Connector_Hirose:Hirose_DF57H-3P-1.2V_1x03_P1.2mm_Socket"
 			(at 128.27 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -837,6 +1131,158 @@
 			(project "LEDS-Subboard"
 				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 135.89 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "619a91d4-7899-4898-ad68-fe52e7aa5a63")
+		(property "Reference" "H3"
+			(at 138.43 16.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 138.43 19.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 135.89 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 135.89 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LEDS-Subboard"
+				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 16.51 19.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63518221-418c-43e5-bac4-072df0ab53cd")
+		(property "Reference" "H4"
+			(at 19.05 17.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 19.05 20.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 16.51 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 16.51 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LEDS-Subboard"
+				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -964,8 +1410,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 96.52 52.07 90)
+		(lib_id "LED_Custom:SST-08-UV-A130H-G405-00")
+		(at 33.02 48.26 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -973,19 +1419,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a7714f9f-238d-4821-8e66-8999c8c6e90f")
-		(property "Reference" "D2"
-			(at 92.964 52.324 90)
+		(uuid "97eea695-64f3-4f03-9455-c04423bca008")
+		(property "Reference" "D1"
+			(at 36.322 50.038 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SST-08-UV-A130H-G405-00"
-			(at 109.728 19.304 90)
+			(at 36.322 52.578 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_Custom:LED_Luminus_SST-08-UV_3.45x3.45mm"
+			(at 33.02 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -994,8 +1453,82 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XP"
-			(at 96.52 52.07 0)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/874/1/Luminus_SST-08H-UV_Datasheet.pdf"
+			(at 33.02 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "405nm UV LED, Luminus SST-08-UV-H, 130deg. Pin 3 = thermal pad"
+			(at 33.02 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86153b43-646e-420c-9da3-553d08a8ecb9")
+		)
+		(pin "3"
+			(uuid "6e912f6d-4df4-4e24-96e7-cd9c9778ca6f")
+		)
+		(pin "2"
+			(uuid "01ec1e31-5608-4d50-b788-16ba48033f28")
+		)
+		(instances
+			(project "LEDS-Subboard"
+				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 139.7 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b82611bc-bedd-4ab3-81b9-df6809a93d4d")
+		(property "Reference" "H5"
+			(at 142.24 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 142.24 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.1mm"
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1006,7 +1539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 52.07 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1016,8 +1549,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 96.52 52.07 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1026,56 +1559,11 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 96.52 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 96.52 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 96.52 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b220171f-c104-412b-8f5c-637a60f19494")
-		)
-		(pin "1"
-			(uuid "ff4edcfd-ed5c-4c84-9a30-1fc64dde94e3")
 		)
 		(instances
 			(project "LEDS-Subboard"
 				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-			(project "PAYLOAD-URC"
-				(path "/536101af-7462-4550-960d-41c0e5530942/c13b28dc-ec4e-4c7c-8ee5-f1c3fa82b8e6"
-					(reference "D2")
+					(reference "H5")
 					(unit 1)
 				)
 			)
@@ -1203,8 +1691,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 33.02 49.53 90)
+		(lib_id "LED_Custom:GD_CSSRM3.14-AJAM-24-1-700-R33_445nm")
+		(at 96.52 52.07 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1212,29 +1700,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "df191646-f174-49c0-a205-6727e14b3f95")
-		(property "Reference" "D1"
-			(at 28.702 49.784 90)
+		(fields_autoplaced yes)
+		(uuid "d707621d-2d45-49a5-aecc-5bf032c63e1d")
+		(property "Reference" "D4"
+			(at 100.33 51.3889 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "DS178_LUXEON_UV_U_Line_405nm"
-			(at 43.434 20.066 90)
+		(property "Value" "GD CSSRM3.14-AJAM-24-1-700-R33"
+			(at 100.33 53.9289 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XP"
-			(at 33.02 49.53 0)
+		(property "Footprint" "LED_Custom:LED_OSRAM_OSLON-Square_3.0x3.0mm"
+			(at 96.52 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1244,8 +1735,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 33.02 49.53 0)
+		(property "Datasheet" "https://look.ams-osram.com/asset/7e467f26-d173-4bdd-b755-870701928b9d/GD-CSSRM3-14.pdf"
+			(at 96.52 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1255,8 +1746,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 33.02 49.53 0)
+		(property "Description" "445nm deep blue LED, 700mA, Vf 2.92V typ, ams-OSRAM OSLON Square. Pin 3 = thermal pad"
+			(at 96.52 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1266,55 +1757,19 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 33.02 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 33.02 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 33.02 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "3"
+			(uuid "9b741109-be8a-4797-b58b-2175562d8725")
 		)
 		(pin "1"
-			(uuid "f129f569-b16d-48bc-a3fc-010414f71564")
+			(uuid "3b7aad13-59e4-4ccd-8454-690984ff25a7")
 		)
 		(pin "2"
-			(uuid "02cbb6e8-6aeb-4db7-8ee3-891d13104c78")
+			(uuid "854d930d-af0f-4791-94ee-84b4a71b1948")
 		)
 		(instances
 			(project "LEDS-Subboard"
 				(path "/484abb1c-9ec5-4b78-9d48-26575d84a969"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-			(project "PAYLOAD-URC"
-				(path "/536101af-7462-4550-960d-41c0e5530942/c13b28dc-ec4e-4c7c-8ee5-f1c3fa82b8e6"
-					(reference "D1")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -1354,7 +1809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SCRB_STD_Passives:R0805"
+		(property "Footprint" "Connector_Hirose:Hirose_DF57H-3P-1.2V_1x03_P1.2mm_Socket"
 			(at 54.61 39.37 0)
 			(hide yes)
 			(show_name no)

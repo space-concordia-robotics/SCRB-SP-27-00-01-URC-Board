@@ -10,4 +10,6 @@
 	(lib (name "SCRB_STD_Passives") (type "KiCad") (uri "/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Libraries-main/SCRB_STD_Passives/SCRB_STD_Passives.kicad_sym") (options "") (descr ""))
 	(lib (name "SCRB_TexasInstruments") (type "KiCad") (uri "/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Libraries-main/SCRB_TexasInstruments/SCRB_TexasInstruments.kicad_sym") (options "") (descr ""))
 	(lib (name "AMPLA7030S-3R3MT") (type "KiCad") (uri "/Users/saski/Documents/Engineering/School/School clubs/SPACE CONCORDIA/Templates-main/Template-JLCPCB-L4-T1.6/kicad_sym/AMPLA7030S-3R3MT.kicad_sym") (options "") (descr ""))
+	(lib (name "LED_Custom") (type "KiCad") (uri "${KIPRJMOD}/New_symbols_Kicad/LED_Custom.kicad_sym") (options "") (descr ""))
+	(lib (name "LED_Custom1") (type "KiCad") (uri "${KIPRJMOD}/New_symbols_Kicad/LED_Custom_libraries/LED_Custom1.kicad_sym") (options "") (descr ""))
 )

@@ -1923,7 +1923,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SCRB_Connectors:JST-GH-SM04B-GHS-TB"
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 158.75 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2502,7 +2502,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SCRB_Connectors:JST-GH-SM04B-GHS-TB"
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 81.28 52.07 0)
 			(hide yes)
 			(show_name no)
