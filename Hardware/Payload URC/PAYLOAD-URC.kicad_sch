@@ -4590,6 +4590,16 @@
 	)
 	(wire
 		(pts
+			(xy 387.35 123.19) (xy 377.19 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6ca388c-41ba-4ead-adc2-16e9efd24634")
+	)
+	(wire
+		(pts
 			(xy 134.62 142.24) (xy 134.62 144.78)
 		)
 		(stroke
@@ -4797,6 +4807,16 @@
 			(type default)
 		)
 		(uuid "d96fcce5-9cda-4a47-b857-6794e0d9013f")
+	)
+	(wire
+		(pts
+			(xy 377.19 123.19) (xy 377.19 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcea2054-c09b-42a4-ba60-d61c4f8a1d48")
 	)
 	(wire
 		(pts
@@ -5724,7 +5744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 46.99 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11293,7 +11313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 48.26 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12024,6 +12044,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "UART4_RTS_DE" input
+			(at 387.35 123.19 180)
+			(uuid "8be77cd5-3298-4856-9018-956d91f78abe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

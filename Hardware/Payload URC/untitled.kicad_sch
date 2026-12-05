@@ -970,12 +970,6 @@
 		(color 0 0 0 0)
 		(uuid "9a1b39c8-b424-4516-8a5f-07f76a65141c")
 	)
-	(junction
-		(at 62.23 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fb2aba1e-bea9-451f-a4c1-5f863da9653b")
-	)
 	(wire
 		(pts
 			(xy 172.72 82.55) (xy 172.72 93.98)
@@ -1058,16 +1052,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 77.47) (xy 62.23 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "811a34e3-7cac-404c-b1d7-e62ea3c2be6c")
-	)
-	(wire
-		(pts
 			(xy 147.32 77.47) (xy 149.86 77.47)
 		)
 		(stroke
@@ -1088,7 +1072,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 77.47) (xy 67.31 77.47)
+			(xy 54.61 77.47) (xy 67.31 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1773,117 +1757,6 @@
 			(project "PAYLOAD-URC"
 				(path "/536101af-7462-4550-960d-41c0e5530942/c13b28dc-ec4e-4c7c-8ee5-f1c3fa82b8e6"
 					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 62.23 77.47 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "46d25850-1d1f-4035-8528-bbc092c344ef")
-		(property "Reference" "TP10"
-			(at 61.214 84.074 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 59.436 86.614 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
-			(at 57.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 62.23 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 62.23 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 62.23 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 62.23 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35c8816a-9727-44d8-9f66-868295234252")
-		)
-		(instances
-			(project "PAYLOAD-URC"
-				(path "/536101af-7462-4550-960d-41c0e5530942/c13b28dc-ec4e-4c7c-8ee5-f1c3fa82b8e6"
-					(reference "TP10")
 					(unit 1)
 				)
 			)
