@@ -735,7 +735,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB:10_GPIO " input
+		(pin "GPIO1" input
 			(at 177.8 111.76 180)
 			(uuid "0a7541d9-4868-4e74-b4fe-6fb12386c4db")
 			(effects

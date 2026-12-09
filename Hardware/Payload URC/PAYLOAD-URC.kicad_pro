@@ -280,6 +280,10 @@
         {
           "diameter": 0.6,
           "drill": 0.3
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.4
         }
       ],
       "zones_allow_external_fillets": false
@@ -518,13 +522,13 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
-      "simulation_model_issue": "ignore",
+      "simulation_model_issue": "error",
       "single_global_label": "ignore",
       "stacked_pin_name": "warning",
       "unannotated": "error",
@@ -820,17 +824,13 @@
         "uuid": "536101af-7462-4550-960d-41c0e5530942"
       }
     ],
-    "used_designators": "SB1-2,H1-4,R1-14,R17,R20-22,R24,R28-47,LD1-4,JP1-8,J1,J4-21,C1-26,SW2,U1-2,U4,U6,U9-12,Y1,#PWR4-6,#PWR19-23,#PWR25,#PWR28,#PWR33-45,#PWR48-51,D1-6,#FLG2-3,#FLG8-9",
+    "used_designators": "#FLG2-3,#FLG8-9,D1-6,#PWR3-6,#PWR19-23,#PWR25,#PWR28,#PWR33-51,Y1,TP1-2,U1-2,U4,U6-7,U9-12,SW2,C1-26,J1,J4-21,JP1-8,LD1-4,R1-14,R17,R20-24,R28-47,H1-4,SB1-2",
     "variants": []
   },
   "sheets": [
     [
       "536101af-7462-4550-960d-41c0e5530942",
       "PAYLOAD-URC"
-    ],
-    [
-      "c8b563a6-05e7-4558-a479-499c86ea7893",
-      "ESD_protection"
     ],
     [
       "c13b28dc-ec4e-4c7c-8ee5-f1c3fa82b8e6",

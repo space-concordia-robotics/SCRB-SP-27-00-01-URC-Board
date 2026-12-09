@@ -5,129 +5,6 @@
 	(uuid "f0939448-66e2-4dda-a2c3-c034692ed948")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -1711,18 +1588,6 @@
 		)
 	)
 	(rectangle
-		(start 189.23 104.14)
-		(end 276.86 182.88)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "3941c06d-9096-4172-916e-228aeb664396")
-	)
-	(rectangle
 		(start 29.21 67.31)
 		(end 185.42 199.39)
 		(stroke
@@ -1733,18 +1598,6 @@
 			(type none)
 		)
 		(uuid "7d32e275-e038-41c3-a301-ec5e5791a9fc")
-	)
-	(rectangle
-		(start 280.67 104.14)
-		(end 367.03 182.88)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "dffeb167-af6c-4be1-bca4-3cfab7c9205e")
 	)
 	(text "ESD PROTECTION\n"
 		(exclude_from_sim no)
@@ -1852,19 +1705,17 @@
 		(color 0 0 0 0)
 		(uuid "974aea23-fa44-4c8a-b27c-2e37e7057f8b")
 	)
-	(junction
-		(at 223.52 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee702824-bfa1-40c3-9b9b-39756259bddd")
+	(no_connect
+		(at 309.88 146.05)
+		(uuid "4b8ab25c-f266-4fd3-8f6c-e2939631b4ad")
 	)
 	(no_connect
 		(at 340.36 151.13)
 		(uuid "8dfe0101-52cb-4125-87e4-50bd1f9416eb")
 	)
 	(no_connect
-		(at 340.36 135.89)
-		(uuid "e59129ea-6c39-4687-b98b-1d493a4057aa")
+		(at 340.36 146.05)
+		(uuid "ac009b37-80e6-42ec-8955-69673a1e1886")
 	)
 	(no_connect
 		(at 309.88 151.13)
@@ -1922,13 +1773,13 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 134.62) (xy 223.52 139.7)
+			(xy 370.84 135.89) (xy 340.36 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2badcc74-19e8-47e0-8044-5ea22bbc7452")
+		(uuid "319ac1d1-8afd-4056-b65b-7ad054db1ece")
 	)
 	(wire
 		(pts
@@ -1939,6 +1790,16 @@
 			(type default)
 		)
 		(uuid "3535c380-b523-4e72-92ff-cc936fd7af16")
+	)
+	(wire
+		(pts
+			(xy 370.84 140.97) (xy 340.36 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38429fe0-0d46-4c09-9c20-8fab5d69c760")
 	)
 	(wire
 		(pts
@@ -2002,13 +1863,23 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 142.24) (xy 254 142.24)
+			(xy 223.52 142.24) (xy 289.56 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6b7c953c-3ef4-47ba-870b-455dcfeef2f7")
+	)
+	(wire
+		(pts
+			(xy 289.56 135.89) (xy 289.56 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733afd2b-f261-4183-9a9c-e808c7bf678b")
 	)
 	(wire
 		(pts
@@ -2049,6 +1920,16 @@
 			(type default)
 		)
 		(uuid "9113316e-8431-41ab-b2f6-01055aaa8023")
+	)
+	(wire
+		(pts
+			(xy 294.64 144.78) (xy 294.64 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92503a6a-9623-4293-862b-9fd479302801")
 	)
 	(wire
 		(pts
@@ -2102,7 +1983,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 144.78) (xy 254 144.78)
+			(xy 223.52 144.78) (xy 294.64 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2112,7 +1993,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 129.54) (xy 223.52 134.62)
+			(xy 223.52 129.54) (xy 223.52 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2122,13 +2003,13 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 135.89) (xy 309.88 135.89)
+			(xy 289.56 135.89) (xy 309.88 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca3d1423-b6ac-41ac-98e4-1c4b78f9a02a")
+		(uuid "c54dc767-a549-4345-91aa-3da77a0e5a47")
 	)
 	(wire
 		(pts
@@ -2139,16 +2020,6 @@
 			(type default)
 		)
 		(uuid "ddf3c2c3-07f2-452d-a1e2-7c53cc141037")
-	)
-	(wire
-		(pts
-			(xy 295.91 140.97) (xy 309.88 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0f2183e-48b7-4ac0-b446-91633931a730")
 	)
 	(wire
 		(pts
@@ -2172,6 +2043,16 @@
 	)
 	(wire
 		(pts
+			(xy 294.64 140.97) (xy 309.88 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eff3abad-26f5-4406-932b-ce11a5a90a1c")
+	)
+	(wire
+		(pts
 			(xy 140.97 133.35) (xy 148.59 133.35)
 		)
 		(stroke
@@ -2190,25 +2071,25 @@
 		)
 		(uuid "f87577a3-c2d6-4b7b-a7af-3da6329da86a")
 	)
-	(label "RS485A"
-		(at 309.88 146.05 180)
+	(label "JTCK-SWCLK"
+		(at 347.98 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "1379a0af-20c1-4a8b-98a3-5a48150f3f84")
+		(uuid "1e52f3a8-9169-4e29-8a2a-3bb61d77eb22")
 	)
-	(label "RS485B"
-		(at 309.88 140.97 180)
+	(label "JTMS-SWDIO"
+		(at 347.98 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "18ca9b68-a8fe-4167-9c70-ab241fb4fdeb")
+		(uuid "3673804b-f83d-415f-895d-e3b2de60003d")
 	)
 	(label "RS485A"
 		(at 157.48 124.46 0)
@@ -2220,6 +2101,16 @@
 		)
 		(uuid "392e5af0-64c6-48ee-a19a-839c9dba8259")
 	)
+	(label "JTCK-SWCLK"
+		(at 297.18 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d9871de-9f37-4f03-a974-d94a15ebb6a1")
+	)
 	(label "RS485A"
 		(at 78.74 97.79 180)
 		(effects
@@ -2229,6 +2120,16 @@
 			(justify right bottom)
 		)
 		(uuid "5f8069a4-ec35-436c-91cf-66a8d3a9cde3")
+	)
+	(label "JTMS-SWDIO"
+		(at 297.18 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c6a71dc-7199-419e-9507-f664232d75a0")
 	)
 	(label "RS485B"
 		(at 78.74 95.25 180)
@@ -2241,26 +2142,6 @@
 		(uuid "7c6b1a48-50b4-4517-9e90-ed1e9bdee0fa")
 	)
 	(label "RS485B"
-		(at 340.36 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d02f6e8-9203-422c-a737-4a9443d7a54a")
-	)
-	(label "RS485A"
-		(at 340.36 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d4a1fbf7-58dc-4706-9dfa-80624d85d422")
-	)
-	(label "RS485B"
 		(at 157.48 133.35 0)
 		(effects
 			(font
@@ -2270,16 +2151,16 @@
 		)
 		(uuid "d5b8f364-c66f-4c20-ac03-9abd123c67ac")
 	)
-	(hierarchical_label "JTCK-SWCLK"
+	(hierarchical_label "JTMS-SWDIO"
 		(shape input)
-		(at 254 144.78 0)
+		(at 370.84 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "321a3986-da43-4073-850e-2f8cded9c189")
+		(uuid "3f78de30-cdc7-42f8-8853-c28ecff0246d")
 	)
 	(hierarchical_label "USART6_TX"
 		(shape input)
@@ -2292,6 +2173,17 @@
 		)
 		(uuid "49f9ed95-3159-4ac7-a0fb-d08a1772b24a")
 	)
+	(hierarchical_label "JTCK-SWCLK"
+		(shape input)
+		(at 370.84 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5adab2f6-3bdc-4324-a4fd-79dfb833240b")
+	)
 	(hierarchical_label "USART6_RX"
 		(shape input)
 		(at 100.33 119.38 180)
@@ -2302,17 +2194,6 @@
 			(justify right)
 		)
 		(uuid "6bec94e6-dded-4aaa-8796-9e5145420441")
-	)
-	(hierarchical_label "JTMS-SWDIO"
-		(shape input)
-		(at 254 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "75d77ac3-5994-4f88-aab3-dbd75300cebf")
 	)
 	(hierarchical_label "5V"
 		(shape input)
@@ -2325,17 +2206,6 @@
 		)
 		(uuid "79f48303-b2c9-4eec-934b-0bd51696f040")
 	)
-	(hierarchical_label "JTMS-SWDIO"
-		(shape input)
-		(at 295.91 135.89 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ad3a6bd8-366f-42ba-a75c-2eeb335cf237")
-	)
 	(hierarchical_label "UART4_RTS_DE"
 		(shape input)
 		(at 92.71 129.54 180)
@@ -2347,17 +2217,6 @@
 		)
 		(uuid "d2df050a-116f-46be-b0df-c8fdf0b4b490")
 	)
-	(hierarchical_label "JTCK-SWCLK"
-		(shape input)
-		(at 295.91 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f07eb3eb-6b91-4812-a8ee-9ace59e6cf63")
-	)
 	(hierarchical_label "3V3"
 		(shape input)
 		(at 223.52 129.54 0)
@@ -2368,118 +2227,6 @@
 			(justify left)
 		)
 		(uuid "f313885a-b888-4669-91ee-352b94c90215")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 223.52 134.62 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00450997-0628-41ce-9c79-790c289da276")
-		(property "Reference" "TP2"
-			(at 228.6 133.3499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 228.6 135.8899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded"
-			(at 223.52 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 223.52 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 223.52 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 223.52 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 223.52 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d3807a64-a44a-4f19-9b31-a991ee912433")
-		)
-		(instances
-			(project "PAYLOAD-URC"
-				(path "/536101af-7462-4550-960d-41c0e5530942/c8b563a6-05e7-4558-a479-499c86ea7893"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3480,7 +3227,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Hirose:Hirose_DF57H-3P-1.2V_1x03_P1.2mm_Socket"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 83.82 97.79 0)
 			(hide yes)
 			(show_name no)

@@ -937,15 +937,6 @@
 		(at 71.12 46.99)
 		(uuid "3abf7d46-72a6-49e8-9f0f-f323ac946182")
 	)
-	(bus_entry
-		(at 105.41 44.45)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48e3291b-f8f1-4baf-9231-20dedfaad631")
-	)
 	(wire
 		(pts
 			(xy 116.84 41.91) (xy 163.83 41.91)
